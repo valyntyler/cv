@@ -15,7 +15,9 @@ Inter-disciplinary Developer and Software Engineer with a specialization in Syst
 
 **BSc**
 
+
 Enschede, Netherlands
+
 
 Sept 2025 – present
 
